@@ -1,9 +1,9 @@
 {
   "metadata": {
     "created_ist": "2026-10-29 20:36:27 IST",
-    "last_run_ist": "2026-12-10 22:34:48 IST",
+    "last_run_ist": "Dec 11, 2026 08:10 IST",
     "timezone": "Asia/Kolkata",
-    "last_updated_ist": "2026-12-10T21:03:48+05:30",
+    "last_updated_ist": "2026-12-11T08:10:58+05:30",
     "total_active_streams": 61,
     "last_email_sent_ist": "Dec 10, 2026 21:03 IST (CHRIST University B.Tech 2027 Session II Opening Alert)"
   },
@@ -35,7 +35,7 @@
       "display_order": 2,
       "active": true,
       "content_fingerprint": "fp_pesu_2027_open_0903",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -66,7 +66,7 @@
       "display_order": 3,
       "active": true,
       "content_fingerprint": "fp_mahe_met_2027_open_0315",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -97,7 +97,7 @@
       "display_order": 7,
       "active": true,
       "content_fingerprint": "fp_jain_jet_2027_open",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -128,7 +128,7 @@
       "display_order": 6,
       "active": true,
       "content_fingerprint": "fp_christ_btech_2027_s2_open_0324",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -159,7 +159,7 @@
       "display_order": 8,
       "active": true,
       "content_fingerprint": "fp_reva_2027_open",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -190,7 +190,7 @@
       "display_order": 29,
       "active": true,
       "content_fingerprint": "fp_kea_kcet_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -221,7 +221,7 @@
       "display_order": 30,
       "active": true,
       "content_fingerprint": "fp_comedk_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -252,7 +252,7 @@
       "display_order": 12,
       "active": true,
       "content_fingerprint": "fp_nmit_nucat_2027_open_jan21",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -283,7 +283,7 @@
       "display_order": 31,
       "active": true,
       "content_fingerprint": "fp_rvce_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -314,7 +314,7 @@
       "display_order": 32,
       "active": true,
       "content_fingerprint": "fp_bmsce_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -345,7 +345,7 @@
       "display_order": 33,
       "active": true,
       "content_fingerprint": "fp_msrit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -376,7 +376,7 @@
       "display_order": 42,
       "active": true,
       "content_fingerprint": "fp_bit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -407,7 +407,7 @@
       "display_order": 41,
       "active": true,
       "content_fingerprint": "fp_dsce_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -438,7 +438,7 @@
       "display_order": 14,
       "active": true,
       "content_fingerprint": "fp_dsu_dsat_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -469,7 +469,7 @@
       "display_order": 44,
       "active": true,
       "content_fingerprint": "fp_sit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -500,7 +500,7 @@
       "display_order": 48,
       "active": true,
       "content_fingerprint": "fp_cmrit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -531,7 +531,7 @@
       "display_order": 43,
       "active": true,
       "content_fingerprint": "fp_bmsit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -562,7 +562,7 @@
       "display_order": 13,
       "active": true,
       "content_fingerprint": "fp_rvu_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -593,7 +593,7 @@
       "display_order": 15,
       "active": true,
       "content_fingerprint": "fp_presidency_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -624,7 +624,7 @@
       "display_order": 45,
       "active": true,
       "content_fingerprint": "fp_kletech_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -655,7 +655,7 @@
       "display_order": 38,
       "active": true,
       "content_fingerprint": "fp_jssstu_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -686,7 +686,7 @@
       "display_order": 39,
       "active": true,
       "content_fingerprint": "fp_nie_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -717,7 +717,7 @@
       "display_order": 23,
       "active": true,
       "content_fingerprint": "fp_iiitb_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -748,7 +748,7 @@
       "display_order": 1,
       "active": true,
       "content_fingerprint": "fp_jeemain_2027_open_1024",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -779,7 +779,7 @@
       "display_order": 18,
       "active": true,
       "content_fingerprint": "fp_jeeadv_2027_may23_official",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -810,7 +810,7 @@
       "display_order": 20,
       "active": true,
       "content_fingerprint": "fp_bitsat_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -841,7 +841,7 @@
       "display_order": 4,
       "active": true,
       "content_fingerprint": "fp_viteee_2027_open_0331",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -872,7 +872,7 @@
       "display_order": 11,
       "active": true,
       "content_fingerprint": "fp_srm_srmjeee_2027_open_1030_cbt2",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -903,7 +903,7 @@
       "display_order": 10,
       "active": true,
       "content_fingerprint": "fp_aeee_2027_nov",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -934,7 +934,7 @@
       "display_order": 21,
       "active": true,
       "content_fingerprint": "fp_iiith_ugee_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -965,7 +965,7 @@
       "display_order": 26,
       "active": true,
       "content_fingerprint": "fp_iiser_iat_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -996,7 +996,7 @@
       "display_order": 19,
       "active": true,
       "content_fingerprint": "fp_iisc_btech_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1027,7 +1027,7 @@
       "display_order": 24,
       "active": false,
       "content_fingerprint": "fp_josaa_csab_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1058,7 +1058,7 @@
       "display_order": 9,
       "active": true,
       "content_fingerprint": "fp_upes_2027_open_0328",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1089,7 +1089,7 @@
       "display_order": 5,
       "active": true,
       "content_fingerprint": "fp_snu_2027_open",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1120,7 +1120,7 @@
       "display_order": 35,
       "active": true,
       "content_fingerprint": "fp_thapar_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1151,7 +1151,7 @@
       "display_order": 36,
       "active": true,
       "content_fingerprint": "fp_lnmiit_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1182,7 +1182,7 @@
       "display_order": 16,
       "active": true,
       "content_fingerprint": "fp_mahindra_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1213,7 +1213,7 @@
       "display_order": 34,
       "active": true,
       "content_fingerprint": "fp_cusat_2027_wait",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1244,7 +1244,7 @@
       "display_order": 17,
       "active": true,
       "content_fingerprint": "fp_ka_ruas_blr_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1275,7 +1275,7 @@
       "display_order": 22,
       "active": true,
       "content_fingerprint": "fp_ka_nitk_surathkal_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1306,7 +1306,7 @@
       "display_order": 25,
       "active": false,
       "content_fingerprint": "fp_nat_jac_delhi_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1337,7 +1337,7 @@
       "display_order": 27,
       "active": true,
       "content_fingerprint": "fp_nat_wbjee_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1368,7 +1368,7 @@
       "display_order": 28,
       "active": true,
       "content_fingerprint": "fp_mhtcet_2027_dates_syllabus_pattern_1118",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1399,7 +1399,7 @@
       "display_order": 37,
       "active": true,
       "content_fingerprint": "fp_ka_iiit_dharwad_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1430,7 +1430,7 @@
       "display_order": 40,
       "active": true,
       "content_fingerprint": "fp_ka_uvce_blr_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1461,7 +1461,7 @@
       "display_order": 46,
       "active": false,
       "content_fingerprint": "fp_ka_bnmit_blr_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1492,7 +1492,7 @@
       "display_order": 47,
       "active": true,
       "content_fingerprint": "fp_ka_rnsit_blr_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1523,7 +1523,7 @@
       "display_order": 49,
       "active": true,
       "content_fingerprint": "fp_ka_nhce_blr_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1554,7 +1554,7 @@
       "display_order": 50,
       "active": true,
       "content_fingerprint": "fp_uceed_2027_closed_nov10_bitsdes",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1585,7 +1585,7 @@
       "display_order": 51,
       "active": true,
       "content_fingerprint": "fp_ashoka_aat_2027_r1_nov23_verified",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1616,7 +1616,7 @@
       "display_order": 52,
       "active": true,
       "content_fingerprint": "fp_other_upsc_nda1_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1647,7 +1647,7 @@
       "display_order": 53,
       "active": true,
       "content_fingerprint": "fp_other_isro_iist_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1678,7 +1678,7 @@
       "display_order": 54,
       "active": true,
       "content_fingerprint": "fp_other_nta_cuetug_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1709,7 +1709,7 @@
       "display_order": 55,
       "active": true,
       "content_fingerprint": "fp_other_iim_ipmat_indore_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1740,7 +1740,7 @@
       "display_order": 56,
       "active": true,
       "content_fingerprint": "fp_other_iim_ipmat_rohtak_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1771,7 +1771,7 @@
       "display_order": 57,
       "active": true,
       "content_fingerprint": "fp_other_nta_jipmat_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1802,7 +1802,7 @@
       "display_order": 58,
       "active": true,
       "content_fingerprint": "fp_other_isi_admission_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1833,7 +1833,7 @@
       "display_order": 59,
       "active": true,
       "content_fingerprint": "fp_other_cmi_entrance_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1864,7 +1864,7 @@
       "display_order": 60,
       "active": true,
       "content_fingerprint": "fp_other_dae_nest_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     },
@@ -1895,7 +1895,7 @@
       "display_order": 61,
       "active": true,
       "content_fingerprint": "fp_other_coa_nata_2027",
-      "last_checked_ist": "Dec 10, 2026 21:03 IST",
+      "last_checked_ist": "Dec 11, 2026 08:10 IST",
       "last_checked": "2026-12-08T20:18:53+05:30",
       "last_successful_check_ist": "Dec 08, 2026 20:18 IST"
     }
@@ -2481,8 +2481,8 @@
     }
   ],
   "pending_delivery_queue": [],
-  "last_updated_ist": "2026-12-10T21:03:48+05:30",
-  "last_checked_human": "Dec 10, 2026 21:03 IST",
+  "last_updated_ist": "2026-12-11T08:10:58+05:30",
+  "last_checked_human": "Dec 11, 2026 08:10 IST",
   "audit_log": [
     {
       "Run_ID": "SCHEDULED-RUN-20261117-AFTERNOON",
