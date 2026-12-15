@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created_ist": "2026-10-29 20:36:27 IST",
-    "last_run_ist": "Dec 15, 2026 20:57 IST",
+    "last_run_ist": "2026-12-15 21:20:39 IST",
     "timezone": "Asia/Kolkata",
     "last_updated_ist": "2026-12-15T20:57:48+05:30",
     "total_active_streams": 61,
@@ -2068,6 +2068,15 @@
       "7d_sent": "2026-12-15",
       "deadline_iso": "2026-12-22",
       "last_reminder_ist": "Dec 15, 2026 08:14 IST"
+    },
+    "OTHER-UPSC-NDA1-2027|2026-12-22|7d": {
+      "event_id": "OTHER-UPSC-NDA1-2027",
+      "deadline_date": "2026-12-22",
+      "days_before": 7,
+      "sent_ist": "2026-12-15 21:20:39 IST",
+      "telegram_ok": false,
+      "email_ok": false,
+      "whatsapp_ok": false
     }
   },
   "notification_log": [
